@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode & SwiftPM
+/Atlas.xcodeproj/
+DerivedData/
+.build/
+.swiftpm/
+*.ipa
+*.xcuserstate
+xcuserdata/
+*.mobileprovision
+*.p12
+
+# Local environment & artifacts
+.env
+.env.*
+artifacts/
+caches/
+tmp/

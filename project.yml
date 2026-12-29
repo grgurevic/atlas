@@ -1,0 +1,72 @@
+name: Atlas
+options:
+  bundleIdPrefix: com.atlas.browser
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "27.3"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_EMIT_LOC_STRINGS: NO
+    LM_SKIP_METADATA_EXTRACTION: YES
+packages:
+  IconKit:
+    path: Packages/IconKit
+targets:
+  Atlas:
+    type: application
+    platform: iOS
+    sources:
+      - path: Atlas
+        excludes:
+          - Resources/Icons
+      - path: Atlas/Resources/Icons
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: IconKit
+    info:
+      path: Atlas/Info.plist
+      properties:
+        CFBundleDisplayName: Atlas
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        CADisableMinimumFrameDurationOnPhone: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoadsInWebContent: true
+          NSAllowsLocalNetworking: true
+        NSCameraUsageDescription: "Allow websites to request camera access for video calls and photos."
+        NSMicrophoneUsageDescription: "Allow websites to request microphone access for calls and recordings."
+        NSLocalNetworkUsageDescription: "Atlas connects to your Mac's local development server over Wi-Fi."
+        NSFaceIDUsageDescription: "Atlas uses Face ID to unlock your Private Tabs."
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.productivity
+        CFBundleURLTypes:
+          - CFBundleURLName: com.atlas.browser.ios
+            CFBundleURLSchemes:
+              - atlas
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.atlas.browser.ios
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: Atlas
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"

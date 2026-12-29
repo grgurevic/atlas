@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024px" height="1024px" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>favicon</title>
+    <defs>
+        <path d="M1024,76.353516 L512.5,949.5 L0.5,75.5 L1024,75.5000008 Z" id="path-1"></path>
+    </defs>
+    <g id="favicon" stroke="none" fill="none" xlink:href="#path-1" fill-rule="evenodd">
+        <polygon id="Triangle" fill="#006FFF" transform="translate(512.5, 512.5) rotate(-180) translate(-512.5, -512.5)" points="512.5 75.5 1024.5 949.5 0.5 949.5"></polygon>
+    </g>
+</svg>
