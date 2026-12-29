@@ -7,9 +7,11 @@
 <p align="center">A native SwiftUI browser for iOS 26+ built on WebKit.</p>
 
 <p align="center">
-  <img src="docs/browsing.png" alt="Atlas browsing view" width="280" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="docs/tabs.png" alt="Atlas tab overview" width="280" />
+  <img src="docs/browsing.png" alt="Atlas browsing view" width="30%" />
+  &nbsp;
+  <img src="docs/tabs.png" alt="Atlas tab overview" width="30%" />
+  &nbsp;
+  <img src="docs/summary.png" alt="Atlas Dynamic Island summary" width="30%" />
 </p>
 
 ## Features
